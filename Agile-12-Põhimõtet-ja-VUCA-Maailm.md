@@ -45,3 +45,4 @@ Traditsioonilised (Waterfall) – kindlad etapid, jäik plaan, vähem kohanemisv
 KISS (Keep It Simple, Stupid) – lihtsus = parem loetavus, testitavus, hooldatavus.
 
 CI/CD (Continuous Integration / Continuous Deployment) – pidev koodi integreerimine ja automaatne juurutamine tagab kiire väärtuse tarnimise.
+![image](https://github.com/user-attachments/assets/3b93101a-e5e0-4e50-9499-334234b6e72b)
