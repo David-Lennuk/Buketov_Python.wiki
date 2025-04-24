@@ -147,35 +147,3 @@ Entities – for example, "User", "Order", "Product"
 Attributes – for example, "user_name", "email", "price"
 
 Relationships – for example, "user makes orders", "product belongs to a category"
-
-XP and ERD Intersections:
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-XP Practice | How ERD Helps
--- | --
-Planning Game | ERD helps quickly model data structures derived from user stories.
-Simple Design | ERD helps avoid unnecessary complexity – only the necessary entities and relationships!
-Client Tests | ERD allows the client to confirm that data meets their expectations.
-Refactoring | A visual data model helps better understand what to change and how.
-Collective Ownership | All team members can understand the ERD – easy overview of data.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-ERD Basic Components
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Symbol/Element | Explanation
--- | --
-Entity | Data object (e.g., User, Order)
-Attribute | Descriptive property (e.g., name, created_at)
-Relationship | Link between two entities (e.g., User –> makes –> Order)
-
-</body></html><!--EndFragment-->
-</body>
-</html>
