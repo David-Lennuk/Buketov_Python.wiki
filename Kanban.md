@@ -1,5 +1,7 @@
 ### ## Teoreetiline osa:
-Kanban'i sõna tähendus:
+![image](https://github.com/user-attachments/assets/ed56fa3e-7000-4ac3-9544-55b1e3c997e8)
+
+## Kanban'i sõna tähendus:
 
 Kan (看) – tähendab jaapani keeles „nähtav“ või „vaatamine“
 
@@ -11,48 +13,48 @@ Kanban on töövoohaldamise meetod, mille eesmärk on parandada protsesside läb
 Kanban’i täiendavad põhimõtted ja väärtused
 Kanban’i metoodika toetub lisaks visuaalsetele tööriistadele ja WIP-limiitidele ka väärtustele, mis aitavad luua efektiivset ja jätkusuutlikku tööprotsessi. Need väärtused on olulised töö sujuvuse, meeskonna heaolu ja kliendile väärtuse pakkumise tagamiseks.
 
-Kanban’i ajalugu
+## Kanban’i ajalugu
 Kanban leiutati Toyota firmas 1940. aastatel. Siis oli see autotootmise korraldamise viis. Juhid teadsid täpselt, kui palju masinaid on vaja toota ja kui palju detaile selleks vaja on. Selline planeerimine võimaldas tsehhidel järgida tootmispõhimõtet täpselt õigel ajal; ning aja jooksul lihvisid töötajad oma oskusi automatismini.
 
 aastatel kohandasid Microsofti töötajad osa selle metoodika põhimõtetest tarkvara väljatöötamiseks. Operatsioonisüsteemide arendusmeeskonnad alustasid toodete loomist voolurežiimis.
 
-Läbipaistvus
+# Läbipaistvus
 
 Läbipaistva tööprotsessi loomine nõuab küpsust ja vastutustundlikkust kogu meeskonnalt. Kõik tööetapid ja -ülesanded on nähtavad kõigile tiimiliikmetele, võimaldades neil jälgida ja mõista kogu tööprotsessi ning tuvastada kitsaskohti.
 
-Tasakaal
+# Tasakaal
 
 Tõhus töö ei tähenda pidevat ületöötamist. Tasakaalu hoidmine töö ja eraelu vahel on kriitilise tähtsusega, et vältida läbipõlemist ja hoida meeskonna produktiivsust kõrgel tasemel. Kanban’i WIP-limiidid aitavad hoida töökoormust kontrolli all ja tagada, et meeskond ei ülekoormaks end.
 
-Koostöö
+# Koostöö
 
 Maksimaalne jõudlus ja kvaliteet saavutatakse tiimi koostöös. Kanban-mudelis lahendab meeskond tööprobleeme ühiselt, jagades teadmisi ja toetades üksteist.
 
-Kliendikesksus
+# Kliendikesksus
 
 Rahulolev klient on töö õnnestumise parim näitaja. Kanban keskendub kliendile väärtuse loomisele, pakkudes järjepidevat ja kvaliteetset toodet või teenust, mis vastab kliendi vajadustele.
 
-Voog
+# Voog
 
 Vooseisundi saavutamine tähendab, et tööülesanded täidetakse kiiresti ja maksimaalse kontsentratsiooniga. Voog on sujuv, katkematu tööprotsess, kus kõik ülesanded liiguvad edasi ilma viivitusteta, tagades efektiivse töövoo.
 
-Juhtkond
+# Juhtkond
 
 Tugev juht loob iseseisva ja vastutustundliku meeskonna, kes suudab tõhusalt töötada ja ise otsuseid langetada. Nõrk juhtimine võib aga demotiveerida ja vähendada meeskonna tõhusust.
 
-Mõistmine
+# Mõistmine
 
 Muudatusi tööprotsessides tehakse vaid siis, kui kogu meeskond mõistab nende vajalikkust ja eesmärki. Protsesside täiustamine nõuab ühist arusaamist ja valmisolekut kohanemiseks.
 
-Nõusolek
+# Nõusolek
 
 Kanban rõhutab kompromisside leidmise olulisust. Töö ja koostöö konfliktide lahendamine kolleegide ja klientidega viib parema töökeskkonnani ja aitab saavutada parimaid tulemusi.
 
-Lugupidamine
+# Lugupidamine
 
 Austus enda, kolleegide ja klientide vastu on hädavajalik, et saavutada tootlikkuse ja kvaliteedi kasv. Tugev meeskond tugineb vastastikusele lugupidamisele ja toetusele, mis loob soodsa pinnase produktiivsuse ja innovatsiooni saavutamiseks.
 
-Kanban'i põhimõtted
+# # Kanban'i põhimõtted
 Visualiseerimine
 
 Kanban-tahvel aitab visualiseerida tööprotsessi ja näha, millises etapis iga tööülesanne parasjagu on. Tüüpiline tahvel koosneb veergudest, mis esindavad tööprotsessi erinevaid etappe, näiteks "Teha", "Käsil" ja "Valmis".
@@ -77,7 +79,7 @@ Kanban toetab pidevat protsessi parendamist, et töö oleks sujuvam ja efektiivs
 
 Näide: Iga nädal hindab tiim oma tahvlil olevate tööde edenemist, arutades, kas on kitsaskohti või ülesandeid, mis vajaksid rohkem ressurssi.
 
-Kanban-tahvli struktuur ja elementide seletus
+## Kanban-tahvli struktuur ja elementide seletus
 Veerud
 
 Kanban-tahvlil on mitu veergu, mis jagavad tööprotsessi etappideks. Tüüpilised veerud on:
@@ -96,7 +98,7 @@ WIP-limiidid
 
 Määravad maksimaalse arvu tööülesandeid, mida saab korraga teha. WIP-limiidid aitavad keskenduda töö lõpetamisele enne uute ülesannete alustamist.
 
-Kanban'i kasutamise eelised
+## Kanban'i kasutamise eelised
 Tööprotsessi läbipaistvus: Kanban-tahvel võimaldab meeskonnal kiirelt ülevaadet saada kogu projektist ja aitab tuvastada kitsaskohti.
 
 Paindlikkus: Kanban ei nõua lühikesi iteratsioone (nagu Scrum), seega saab tööd jätkata pidevalt ilma kindlaksmääratud tsükliteta.
@@ -107,7 +109,7 @@ Kohandatavus: Kanban on väga kohandatav ja sobib erinevatele tööprotsessidele
 
 
 
-Definition of Done’i olulised aspektid
+## Definition of Done’i olulised aspektid
 Definition of Done (DOD) on arendustööde lõpetamise kriteeriumite kogum, mille järgi hinnatakse, kas ülesanne või funktsioon on täielikult valmis. DOD aitab vältida segadust ja ebaselgust, määrates konkreetsed nõuded, mille iga ülesanne peab täitma, et seda saaks lugeda lõpetatuks. See on oluline nii kvaliteedi kui ka töövoo sujuvuse tagamiseks.
 
 Töökorras kood:
@@ -170,7 +172,7 @@ Code review on tehtud.
 
 Üksus- ja integratsioonitestid on läbitud.
 
-Definition of Done’i eelised
+## Definition of Done’i eelised
 Selge lõpetamise kriteerium: Meeskonnal on ühine arusaam, mida tähendab „lõpetatud“ ülesanne, mis aitab vältida ebaselgust.
 
 Kvaliteedi tagamine: DOD loob kvaliteedistandardi, mis aitab tagada, et iga ülesanne või funktsioon on põhjalikult kontrollitud ja hästi dokumenteeritud.
