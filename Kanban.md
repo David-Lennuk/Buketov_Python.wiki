@@ -54,6 +54,8 @@ Kanban rõhutab kompromisside leidmise olulisust. Töö ja koostöö konfliktide
 
 Austus enda, kolleegide ja klientide vastu on hädavajalik, et saavutada tootlikkuse ja kvaliteedi kasv. Tugev meeskond tugineb vastastikusele lugupidamisele ja toetusele, mis loob soodsa pinnase produktiivsuse ja innovatsiooni saavutamiseks.
 
+![image](https://github.com/user-attachments/assets/acb12835-5661-480b-a12b-f4e3fc1dd0b0)
+
 # # Kanban'i põhimõtted
 Visualiseerimine
 
