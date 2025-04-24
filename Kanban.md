@@ -1,4 +1,4 @@
-### ## Teoreetiline osa:
+### Teoreetiline osa:
 ![image](https://github.com/user-attachments/assets/ed56fa3e-7000-4ac3-9544-55b1e3c997e8)
 
 ## Kanban'i sõna tähendus:
@@ -56,7 +56,7 @@ Austus enda, kolleegide ja klientide vastu on hädavajalik, et saavutada tootlik
 
 ![image](https://github.com/user-attachments/assets/acb12835-5661-480b-a12b-f4e3fc1dd0b0)
 
-# # Kanban'i põhimõtted
+# Kanban'i põhimõtted
 Visualiseerimine
 
 Kanban-tahvel aitab visualiseerida tööprotsessi ja näha, millises etapis iga tööülesanne parasjagu on. Tüüpiline tahvel koosneb veergudest, mis esindavad tööprotsessi erinevaid etappe, näiteks "Teha", "Käsil" ja "Valmis".
@@ -182,3 +182,5 @@ Kvaliteedi tagamine: DOD loob kvaliteedistandardi, mis aitab tagada, et iga üle
 Protsessi läbipaistvus: DOD muudab tööprotsessi läbipaistvaks ja vähendab riski, et ülesandeid märgitakse lõpetatuks enne, kui need tegelikult valmis on.
 
 Süsteemi ja projekti terviklikkus: DOD nõuab, et iga ülesanne integreeritakse ja testitakse süsteemi kontekstis, mis tagab projekti sujuva töö ja hooldatavuse.
+
+![image](https://github.com/user-attachments/assets/4ec35148-94a6-4648-88bb-f0ac9f55519c)
