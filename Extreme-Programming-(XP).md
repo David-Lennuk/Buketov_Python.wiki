@@ -2,6 +2,7 @@
 Theoretical Part:
 Extreme Programming (XP) is an agile development methodology aimed at achieving speed and simplicity by following strict rules and guiding values. XP relies on short development cycles, continuous testing, and close collaboration. XP focuses on user feedback and short release cycles to make the process flexible and adapt it in real-time to client needs.
 
+
 # A Little History:
 Creator: Kent Beck, one of the leading software development experts, known for his contributions to software development methods.
 
@@ -133,6 +134,8 @@ Project Management or Planning Practices
 
 Code Refactoring
 XP teams use refactoring to deliver well-designed and business-valuable software in each short iteration. The goal of this technique is continuous improvement of the code by removing excess parts, unnecessary functions, and increasing the cohesion of the code while decentralizing elements. An XP team member would recommend keeping the code clean and simple so it is easy to understand and modify when needed.
+
+![image](https://github.com/user-attachments/assets/cdd7c484-e420-4d25-bb0c-46469bf694ef)
 
 # Theoretical Appendix: ERD (Entity-Relationship Diagram) in the XP Context
 Why ERD fits XP?
