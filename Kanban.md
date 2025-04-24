@@ -1,186 +1,158 @@
-### Teoreetiline osa:
+### Theoretical Part:
 ![image](https://github.com/user-attachments/assets/ed56fa3e-7000-4ac3-9544-55b1e3c997e8)
 
-## Kanban'i sõna tähendus:
+## Meaning of the word "Kanban":
 
-Kan (看) – tähendab jaapani keeles „nähtav“ või „vaatamine“
+Kan (看) – means "visible" or "to look" in Japanese.
 
-Ban (板) – tähendab „kaart“ või „tahvel“
+Ban (板) – means "board" or "plank."
 
-## Mis on Kanban?
-Kanban on töövoohaldamise meetod, mille eesmärk on parandada protsesside läbipaistvust, efektiivsust ja tõhusust, kasutades visuaalseid töövootahvleid, et jälgida tööde edenemist. Algselt tootmisprotsessidest pärit Kanban on tänapäeval levinud tarkvaraarenduse ja projektijuhtimise metoodikana, mis aitab vähendada ülekoormust ja tõsta tootlikkust.
+## What is Kanban?
+Kanban is a workflow management method aimed at improving process transparency, efficiency, and effectiveness by using visual boards to track task progress. Originally from manufacturing processes, Kanban is now widely used in software development and project management as a methodology that helps reduce overload and increase productivity.
 
-Kanban’i täiendavad põhimõtted ja väärtused
-Kanban’i metoodika toetub lisaks visuaalsetele tööriistadele ja WIP-limiitidele ka väärtustele, mis aitavad luua efektiivset ja jätkusuutlikku tööprotsessi. Need väärtused on olulised töö sujuvuse, meeskonna heaolu ja kliendile väärtuse pakkumise tagamiseks.
+### Kanban’s Complementary Principles and Values
+Kanban’s methodology relies not only on visual tools and WIP (Work In Progress) limits but also on values that help create an effective and sustainable workflow. These values are essential for ensuring smooth work, team well-being, and delivering value to the customer.
 
-## Kanban’i ajalugu
-Kanban leiutati Toyota firmas 1940. aastatel. Siis oli see autotootmise korraldamise viis. Juhid teadsid täpselt, kui palju masinaid on vaja toota ja kui palju detaile selleks vaja on. Selline planeerimine võimaldas tsehhidel järgida tootmispõhimõtet täpselt õigel ajal; ning aja jooksul lihvisid töötajad oma oskusi automatismini.
+## History of Kanban
+Kanban was invented by the Toyota company in the 1940s as a way to organize car production. Managers knew exactly how many cars needed to be produced and how many parts were required. This kind of planning allowed the factories to follow a just-in-time production principle, and over time, employees refined their skills toward automation.
 
-aastatel kohandasid Microsofti töötajad osa selle metoodika põhimõtetest tarkvara väljatöötamiseks. Operatsioonisüsteemide arendusmeeskonnad alustasid toodete loomist voolurežiimis.
+In the 2000s, Microsoft employees adapted some of these principles for software development. Operating system development teams began creating products in a flow mode.
 
-# Läbipaistvus
+# Transparency
+Creating a transparent workflow requires maturity and responsibility from the entire team. All work stages and tasks are visible to all team members, allowing them to monitor and understand the entire workflow and identify bottlenecks.
 
-Läbipaistva tööprotsessi loomine nõuab küpsust ja vastutustundlikkust kogu meeskonnalt. Kõik tööetapid ja -ülesanded on nähtavad kõigile tiimiliikmetele, võimaldades neil jälgida ja mõista kogu tööprotsessi ning tuvastada kitsaskohti.
+# Balance
+Effective work doesn’t mean constant overwork. Maintaining balance between work and personal life is critical to avoiding burnout and maintaining high team productivity. Kanban’s WIP limits help keep workload in check and ensure the team doesn't overwhelm itself.
 
-# Tasakaal
+# Collaboration
+Maximum performance and quality are achieved through team collaboration. In the Kanban model, the team solves work problems together, sharing knowledge and supporting each other.
 
-Tõhus töö ei tähenda pidevat ületöötamist. Tasakaalu hoidmine töö ja eraelu vahel on kriitilise tähtsusega, et vältida läbipõlemist ja hoida meeskonna produktiivsust kõrgel tasemel. Kanban’i WIP-limiidid aitavad hoida töökoormust kontrolli all ja tagada, et meeskond ei ülekoormaks end.
+# Customer-Centricity
+A satisfied customer is the best indicator of work success. Kanban focuses on creating value for the customer by delivering a consistent and high-quality product or service that meets the customer’s needs.
 
-# Koostöö
+# Flow
+Achieving flow means completing tasks quickly and with maximum focus. Flow is a smooth, uninterrupted process where all tasks move forward without delays, ensuring an efficient workflow.
 
-Maksimaalne jõudlus ja kvaliteet saavutatakse tiimi koostöös. Kanban-mudelis lahendab meeskond tööprobleeme ühiselt, jagades teadmisi ja toetades üksteist.
+# Leadership
+Strong leadership creates an independent and responsible team that can work effectively and make decisions on its own. Weak leadership, on the other hand, can demotivate and reduce team effectiveness.
 
-# Kliendikesksus
+# Understanding
+Changes in the workflow are made only when the entire team understands their necessity and purpose. Process improvements require a shared understanding and a willingness to adapt.
 
-Rahulolev klient on töö õnnestumise parim näitaja. Kanban keskendub kliendile väärtuse loomisele, pakkudes järjepidevat ja kvaliteetset toodet või teenust, mis vastab kliendi vajadustele.
+# Consent
+Kanban emphasizes the importance of finding compromises. Resolving conflicts over work and collaboration with colleagues and customers leads to a better work environment and helps achieve the best results.
 
-# Voog
-
-Vooseisundi saavutamine tähendab, et tööülesanded täidetakse kiiresti ja maksimaalse kontsentratsiooniga. Voog on sujuv, katkematu tööprotsess, kus kõik ülesanded liiguvad edasi ilma viivitusteta, tagades efektiivse töövoo.
-
-# Juhtkond
-
-Tugev juht loob iseseisva ja vastutustundliku meeskonna, kes suudab tõhusalt töötada ja ise otsuseid langetada. Nõrk juhtimine võib aga demotiveerida ja vähendada meeskonna tõhusust.
-
-# Mõistmine
-
-Muudatusi tööprotsessides tehakse vaid siis, kui kogu meeskond mõistab nende vajalikkust ja eesmärki. Protsesside täiustamine nõuab ühist arusaamist ja valmisolekut kohanemiseks.
-
-# Nõusolek
-
-Kanban rõhutab kompromisside leidmise olulisust. Töö ja koostöö konfliktide lahendamine kolleegide ja klientidega viib parema töökeskkonnani ja aitab saavutada parimaid tulemusi.
-
-# Lugupidamine
-
-Austus enda, kolleegide ja klientide vastu on hädavajalik, et saavutada tootlikkuse ja kvaliteedi kasv. Tugev meeskond tugineb vastastikusele lugupidamisele ja toetusele, mis loob soodsa pinnase produktiivsuse ja innovatsiooni saavutamiseks.
+# Respect
+Respect for oneself, colleagues, and customers is essential for achieving productivity and quality growth. A strong team is built on mutual respect and support, creating a favorable environment for productivity and innovation.
 
 ![image](https://github.com/user-attachments/assets/acb12835-5661-480b-a12b-f4e3fc1dd0b0)
 
-# Kanban'i põhimõtted
-Visualiseerimine
+# Kanban Principles
+Visualization
 
-Kanban-tahvel aitab visualiseerida tööprotsessi ja näha, millises etapis iga tööülesanne parasjagu on. Tüüpiline tahvel koosneb veergudest, mis esindavad tööprotsessi erinevaid etappe, näiteks "Teha", "Käsil" ja "Valmis".
+A Kanban board helps visualize the workflow and see at which stage each task currently is. A typical board consists of columns representing different stages of the workflow, such as "To Do," "In Progress," and "Done."
 
-Näide: Meeskonnaliikmed saavad lihtsasti vaadata, millised ülesanded on käimas ja kus on võimalik kitsaskohti.
+Example: Team members can easily see which tasks are in progress and where bottlenecks might occur.
 
-Töökoormuse piiramine (WIP - Work In Progress)
+Work-in-Progress (WIP) Limits
 
-Kanban piirab korraga teostatavate ülesannete arvu, et vähendada ülekoormust ja tõsta efektiivsust. WIP-limiidid tagavad, et tiim keskendub lõpetamata töödele, enne kui võetakse juurde uusi ülesandeid.
+Kanban limits the number of tasks being worked on simultaneously to reduce overload and increase efficiency. WIP limits ensure the team focuses on finishing tasks before taking on new ones.
 
-Näide: Kui veerus "Käsil" on limiidiks 3, siis tiim ei alusta uut ülesannet, kui seal on juba 3 tööd pooleli.
+Example: If the WIP limit in the "In Progress" column is 3, the team will not start a new task if there are already 3 tasks in progress.
 
-Voogude juhtimine ja mõõtmine
+Flow Management and Measurement
 
-Kanban keskendub töövoo sujuvuse parandamisele ja optimeerimisele, jälgides, kui kaua kulub ülesandel liikumiseks ühest etapist teise. Eesmärk on saavutada kiire ja katkematu töövoog.
+Kanban focuses on improving and optimizing the flow of tasks, measuring how long it takes for a task to move from one stage to another. The goal is to achieve a fast and continuous flow of work.
 
-Näide: Kui töö jääb ühte etappi liiga kauaks kinni, saab tiim analüüsida, mis põhjustab viivitust, ja vajadusel teha muudatusi.
+Example: If a task is stuck in one stage for too long, the team can analyze what causes the delay and make changes if necessary.
 
-Jätkuv täiustamine
+Continuous Improvement
 
-Kanban toetab pidevat protsessi parendamist, et töö oleks sujuvam ja efektiivsem. Tiim hindab regulaarselt oma protsesse ja teeb vajadusel muudatusi, et töövoogu veelgi parandada.
+Kanban supports continuous process improvement to make work smoother and more efficient. The team regularly assesses its processes and makes changes to improve the workflow.
 
-Näide: Iga nädal hindab tiim oma tahvlil olevate tööde edenemist, arutades, kas on kitsaskohti või ülesandeid, mis vajaksid rohkem ressurssi.
+Example: Every week, the team evaluates the progress of tasks on their board, discussing if there are any bottlenecks or tasks that require more resources.
 
-## Kanban-tahvli struktuur ja elementide seletus
-Veerud
+## Kanban Board Structure and Element Explanation
+Columns
 
-Kanban-tahvlil on mitu veergu, mis jagavad tööprotsessi etappideks. Tüüpilised veerud on:
+The Kanban board has several columns that break down the workflow into stages. Typical columns include:
 
-Teha (To Do): Kõik ülesanded, mis vajavad täitmist.
+- To Do: All tasks that need to be completed.
+- In Progress: Tasks that are currently being worked on.
+- Done: Tasks that are completed.
 
-Käsil (In Progress): Tööülesanded, mis on pooleli.
+Cards
 
-Valmis (Done): Töö, mis on lõpetatud.
+Each task is represented by a card that moves across the board from one column to another. Cards usually contain task titles, priority, deadlines, and additional information.
 
-Kaardid
+WIP Limits
 
-Iga ülesanne on esindatud kaardina, mis liigub tahvlil ühest veerust teise. Kaardid sisaldavad tihti ülesande nimetust, tähtsust, tähtpäeva ja lisainfot.
+Set the maximum number of tasks that can be worked on at once. WIP limits help focus on completing tasks before starting new ones.
 
-WIP-limiidid
+## Advantages of Using Kanban
+Workflow Transparency: A Kanban board enables the team to get a quick overview of the entire project and helps identify bottlenecks.
 
-Määravad maksimaalse arvu tööülesandeid, mida saab korraga teha. WIP-limiidid aitavad keskenduda töö lõpetamisele enne uute ülesannete alustamist.
+Flexibility: Kanban doesn’t require short iterations (like Scrum), so work can continue continuously without defined cycles.
 
-## Kanban'i kasutamise eelised
-Tööprotsessi läbipaistvus: Kanban-tahvel võimaldab meeskonnal kiirelt ülevaadet saada kogu projektist ja aitab tuvastada kitsaskohti.
+Increased Efficiency: With WIP limits, the team focuses on completing tasks, reducing the number of tasks in progress, and increasing the smoothness of the workflow.
 
-Paindlikkus: Kanban ei nõua lühikesi iteratsioone (nagu Scrum), seega saab tööd jätkata pidevalt ilma kindlaksmääratud tsükliteta.
+Adaptability: Kanban is highly adaptable and suitable for various workflows, from manufacturing to software development.
 
-Efektiivsuse tõus: WIP-limiitidega keskendub meeskond ülesannete lõpetamisele, mis vähendab pooleli olevate tööde arvu ja suurendab töövoo sujuvust.
+## Important Aspects of the Definition of Done
+The Definition of Done (DOD) is a set of criteria for evaluating whether a task or feature is fully complete. DOD helps avoid confusion and ambiguity by specifying the requirements each task must meet to be considered done. It is important for both quality and workflow smoothness.
 
-Kohandatavus: Kanban on väga kohandatav ja sobib erinevatele tööprotsessidele, alates tootmisest kuni tarkvaraarenduseni.
+Working Code:
 
+The code must meet the task requirements and work without errors. This means all functions must operate as initially designed.
 
+Testing:
 
-## Definition of Done’i olulised aspektid
-Definition of Done (DOD) on arendustööde lõpetamise kriteeriumite kogum, mille järgi hinnatakse, kas ülesanne või funktsioon on täielikult valmis. DOD aitab vältida segadust ja ebaselgust, määrates konkreetsed nõuded, mille iga ülesanne peab täitma, et seda saaks lugeda lõpetatuks. See on oluline nii kvaliteedi kui ka töövoo sujuvuse tagamiseks.
+All created code must be tested. Testing may include automated tests, unit tests, or manual checks to ensure the code's reliability and quality.
 
-Töökorras kood:
+Documentation:
 
-Kood peab vastama ülesandele ja töötama vigadeta. See tähendab, et kõik funktsioonid peavad toimima nii, nagu algselt kavandatud.
+The code must be well-documented, including comments within the code and/or separate documentation regarding usage instructions or technical details. This makes it easier for other developers and team members to understand the code and make future modifications.
 
-Testimine:
+Approval from Client or Team:
 
-Kõik loodud kood peab olema testitud. Testimine võib hõlmata automaatseid teste, üksusteste või manuaalseid kontrolle, et veenduda koodi töökindluses ja kvaliteedis.
+The completed task must meet the client’s or company’s requirements. Before marking the task as done, approval must be obtained from stakeholders or the product owner.
 
-Dokumentatsioon:
+Compliance with Standards:
 
-Kood peab olema hästi dokumenteeritud, sealhulgas kommentaarid koodis ja/või eraldi dokumentatsioon kasutusjuhendite või tehniliste detailide osas. See lihtsustab teistele arendajatele ja tiimiliikmetele koodi mõistmist ja hilisemaid täiendusi.
+The code and project must adhere to the company's or project’s quality and style standards (e.g., code style, commenting conventions, file structure). This ensures consistency in the project and simplifies future maintenance.
 
-Kliendi või meeskonna heakskiit:
+Integration:
 
-Valminud ülesanne peab vastama kliendi või ettevõtte nõuetele. Enne ülesande lõpetatuks märkimist saadakse sidusrühmade või tooteomaniku nõusolek.
+The code must be integrated into the existing system or application and checked to ensure it doesn’t introduce new bugs or issues.
 
-Kooskõla standarditega:
-
-Kood ja projekt peavad vastama ettevõtte või projekti kvaliteedi- ja stiilistandarditele (nt koodistiil, kommentaaride kirjutamise tavad, failistruktuur). See tagab projekti ühtsuse ja lihtsustab tulevast hooldustööd.
-
-Integreerimine:
-
-Kood peab olema integreeritud olemasolevasse süsteemi või rakendusse ning peab olema kontrollitud, et see ei tekita uusi vigu või probleeme.
-
-Näide:
+Example:
 
 Definition of Done:
 
-Andmete edastamine serverisse töötab 100% juhtudest.
+- Data transmission to the server works 100% of the time.
+- Transmitted data includes:
+  - User's GPS data (latitude and longitude).
+  - The time the data was sent.
+- Data transmission is secure:
+  - HTTPS protocol is used.
+  - Data is encrypted according to the company’s security standards.
+- The transmission process is logged:
+  - Each data transmission is logged to the server with status (success or failure).
+- The following scenarios have been tested:
+  - Successful data transmission.
+  - No network connection (the user receives an error message).
+  - Incorrect data structure (server rejects and logs the error).
+- The team has reviewed the solution:
+  - Code review has been done.
+  - Unit and integration tests have passed.
 
-Edastatud andmed sisaldavad:
+## Advantages of the Definition of Done
+Clear Completion Criteria: The team has a shared understanding of what "done" means, helping avoid ambiguity.
 
-Kasutaja GPS-andmeid (laius- ja pikkuskraad).
+Quality Assurance: DOD establishes a quality standard to ensure that each task or feature is thoroughly checked and well-documented.
 
-Aega, millal andmed saadeti.
+Process Transparency: DOD makes the workflow transparent and reduces the risk of tasks being marked as done before they are truly finished.
 
-Andmete edastamine on turvaline:
-
-Kasutatakse HTTPS-protokolli.
-
-Andmed on krüpteeritud vastavalt ettevõtte turvastandarditele.
-
-Edastamise protsess on logitud:
-
-Iga andmesaatmine logitakse serverisse koos staatusega (edu või tõrge).
-
-Testitud on järgmised olukorrad:
-
-Edukas andmete saatmine.
-
-Võrguühenduse puudumine (kasutaja saab tõrketeate).
-
-Vale andmestruktuur (server lükkab tagasi ja logib vea).
-
-Tiim on üle vaadanud lahenduse:
-
-Code review on tehtud.
-
-Üksus- ja integratsioonitestid on läbitud.
-
-## Definition of Done’i eelised
-Selge lõpetamise kriteerium: Meeskonnal on ühine arusaam, mida tähendab „lõpetatud“ ülesanne, mis aitab vältida ebaselgust.
-
-Kvaliteedi tagamine: DOD loob kvaliteedistandardi, mis aitab tagada, et iga ülesanne või funktsioon on põhjalikult kontrollitud ja hästi dokumenteeritud.
-
-Protsessi läbipaistvus: DOD muudab tööprotsessi läbipaistvaks ja vähendab riski, et ülesandeid märgitakse lõpetatuks enne, kui need tegelikult valmis on.
-
-Süsteemi ja projekti terviklikkus: DOD nõuab, et iga ülesanne integreeritakse ja testitakse süsteemi kontekstis, mis tagab projekti sujuva töö ja hooldatavuse.
+System and Project Integrity: DOD requires that each task be integrated and tested within the system context, ensuring smooth operation and maintainability of the project.
 
 ![image](https://github.com/user-attachments/assets/4ec35148-94a6-4648-88bb-f0ac9f55519c)
