@@ -1,3 +1,4 @@
+Extreme Programming (XP)
 Theoretical Part:
 Extreme Programming (XP) is an agile development methodology aimed at achieving speed and simplicity by following strict rules and guiding values. XP relies on short development cycles, continuous testing, and close collaboration. XP focuses on user feedback and short release cycles to make the process flexible and adapt it in real-time to client needs.
 
