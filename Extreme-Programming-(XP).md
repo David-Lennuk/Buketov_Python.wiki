@@ -1,49 +1,49 @@
-Extreme Programming (XP)
+## Extreme Programming (XP)
 Theoretical Part:
 Extreme Programming (XP) is an agile development methodology aimed at achieving speed and simplicity by following strict rules and guiding values. XP relies on short development cycles, continuous testing, and close collaboration. XP focuses on user feedback and short release cycles to make the process flexible and adapt it in real-time to client needs.
 
-A Little History:
+# A Little History:
 Creator: Kent Beck, one of the leading software development experts, known for his contributions to software development methods.
 
 Created: XP (Extreme Programming) was developed in the 1990s in response to the need to improve the speed and quality of software development processes. The initial inspiration came from Beck's experiences working on projects where the focus was on tight collaboration and rapid changes.
 
 Agile Software Development Method: XP is one of the most popular Agile methods. Its main goal is to make software development flexible, high-quality, and well-adapted to the changing needs of clients. XP focuses on small iterations, continuous code development, and close teamwork.
 
-Difficulties in Implementation
+# Difficulties in Implementation
 Requires High Discipline: XP demands strict adherence to practices such as pair programming, continuous integration, and frequent releases. Not all teams are ready for such a level of discipline.
 
 Intensive Communication: XP requires close collaboration both within the team and with the client. This can be difficult in remote teams or when communication with the client is limited.
 
-Focus on Development
+# Focus on Development
 XP focuses primarily on technical development: high-quality code, refactoring, testing, and iterations. Less attention is paid to project management or the needs of larger organizations, which is why Scrum or Kanban are often preferred.
 
 For leaders seeking a clear structure and control, Scrum, with its framework (sprints, roles, artifacts), seems more attractive.
 
-Not Suitable for Large Projects
+# Not Suitable for Large Projects
 XP works best in small teams (3–10 people) because it requires close communication. In larger teams or more complex organizational structures, implementing XP can be very difficult.
 
 In large projects with many stakeholders, Scrum or SAFe (Scaled Agile Framework) offer a more structured approach.
 
-Difficulties in Understanding the Practices
+# Difficulties in Understanding the Practices
 Many XP practices, such as pair programming, create skepticism in teams and organizations:
 
 Pair programming may seem inefficient because one task requires two people to participate.
 
 Continuous code refactoring and writing unit tests may seem unnecessary if the importance of code quality is not understood in the company.
 
-Limited Adaptability to Hybrid Methods
+# Limited Adaptability to Hybrid Methods
 Nowadays, hybrid methods (e.g., Scrum + Kanban) are often used. XP is less flexible in this regard and difficult to combine with other approaches.
 
 Scrum offers a clearer and more structured process with its roles and artifacts.
 
-When is XP Relevant:
+# When is XP Relevant:
 In small team projects, where there are high technical requirements.
 
 Projects where code quality is critically important.
 
 Projects where requirements change frequently and rapid adaptation is needed.
 
-XP Core Values
+# XP Core Values
 Simplicity: Always look for the simplest and most effective solution that meets the needs. Simplicity helps avoid unnecessary complexity and focus on essential features.
 
 Communication: XP emphasizes fast and open communication so team members can discuss issues and find solutions together. Problems are solved faster when the whole team is involved and reacts promptly.
@@ -54,7 +54,7 @@ Courage: The team needs the courage to be open about progress and possible probl
 
 Respect: Respect between team members and clients is essential for the team to work together and share responsibility. XP values each member's contribution and builds trust.
 
-XP Core Principles
+# XP Core Principles
 Rapid Feedback: Team members understand the received feedback and respond to it immediately.
 
 Assumed Simplicity: Developers focus on the task at hand and follow the principles of YAGNI (You Ain't Gonna Need It) and DRY (Don't Repeat Yourself).
@@ -65,7 +65,7 @@ Embracing Change: If the client feels that the product needs changes, developers
 
 Quality Work: A well-working team creates a valuable product and is proud of it.
 
-5 XP Phases and Iterative Development Cycle
+## 5 XP Phases and Iterative Development Cycle
 1. Planning
 The client meets with the development team and shares requirements in the form of user stories, which describe the desired outcomes and help understand the necessary functionalities.
 
@@ -95,7 +95,7 @@ Acceptance Tests: Client-run tests to check if the system meets business require
 5. Listening
 Continuous communication – Clients and project managers participate to ensure the team understands the client’s needs and adapts the system according to changes and demands.
 
-12 XP Practices
+# 12 XP Practices
 Planning Game: Used to set goals and define objectives.
 
 Client Tests: Tests created by the client to ensure the new feature meets the requirements.
@@ -134,15 +134,15 @@ Project Management or Planning Practices
 Code Refactoring
 XP teams use refactoring to deliver well-designed and business-valuable software in each short iteration. The goal of this technique is continuous improvement of the code by removing excess parts, unnecessary functions, and increasing the cohesion of the code while decentralizing elements. An XP team member would recommend keeping the code clean and simple so it is easy to understand and modify when needed.
 
-Theoretical Appendix: ERD (Entity-Relationship Diagram) in the XP Context
+# Theoretical Appendix: ERD (Entity-Relationship Diagram) in the XP Context
 Why ERD fits XP?
 
 Extreme Programming (XP) focuses on rapid development and close collaboration. In order for the whole team (including clients!) to understand the system's data model early in development, visual representation of data structures is very important. ERD diagrams help achieve this.
 
-What is an ERD (Entity-Relationship Diagram)?
+# What is an ERD (Entity-Relationship Diagram)?
 ERD, or Entity-Relationship Diagram, is a visual representation showing how data entities are related.
 
-ERD depicts:
+# ERD depicts:
 Entities – for example, "User", "Order", "Product"
 
 Attributes – for example, "user_name", "email", "price"
