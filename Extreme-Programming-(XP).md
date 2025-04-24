@@ -10,6 +10,8 @@ Created: XP (Extreme Programming) was developed in the 1990s in response to the 
 
 Agile Software Development Method: XP is one of the most popular Agile methods. Its main goal is to make software development flexible, high-quality, and well-adapted to the changing needs of clients. XP focuses on small iterations, continuous code development, and close teamwork.
 
+![image](https://github.com/user-attachments/assets/c1ed36f5-6231-44b6-bd95-fd0327375bad)
+
 # Difficulties in Implementation
 Requires High Discipline: XP demands strict adherence to practices such as pair programming, continuous integration, and frequent releases. Not all teams are ready for such a level of discipline.
 
@@ -96,6 +98,8 @@ Acceptance Tests: Client-run tests to check if the system meets business require
 5. Listening
 Continuous communication – Clients and project managers participate to ensure the team understands the client’s needs and adapts the system according to changes and demands.
 
+![image](https://github.com/user-attachments/assets/4a500913-d8ce-459e-a7f3-6bfea83a4f58)
+
 # 12 XP Practices
 Planning Game: Used to set goals and define objectives.
 
@@ -151,3 +155,5 @@ Entities – for example, "User", "Order", "Product"
 Attributes – for example, "user_name", "email", "price"
 
 Relationships – for example, "user makes orders", "product belongs to a category"
+
+![image](https://github.com/user-attachments/assets/774faf50-4cd0-4605-b090-927352089667)
