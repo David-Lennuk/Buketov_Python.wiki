@@ -192,6 +192,8 @@ The five Lean principles form the foundation of creating an efficient organizati
 
 Recommendation: Start implementing these principles in small steps, focusing on continuous improvement and transparent communication within teams and stakeholders.
 
+![GBM5](https://github.com/user-attachments/assets/9623eb83-b2a0-4615-8542-40ea423316b6)
+
 ## 10. Lean vs. Agile vs. DevOps
 
 ![{1EA03FC6-1453-4935-8939-FEF651B3139F}](https://github.com/user-attachments/assets/bfc28a4e-b480-4801-bc2c-5161d7335968)
