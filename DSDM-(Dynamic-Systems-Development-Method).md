@@ -1,7 +1,12 @@
 ## 1. What is DSDM?
+
+![image](https://github.com/user-attachments/assets/2f37f409-1f1e-47f3-8d1e-c1abdaf67de8)
+
 **DSDM (Dynamic Systems Development Method)** is an Agile project delivery framework that emphasizes the full project lifecycle—from planning and requirements gathering to delivery and maintenance. It was first released in 1994 in the UK to address the need for a structured yet flexible method for rapid application development (RAD). DSDM provides clear guidelines, principles, roles, and practices for delivering quality solutions on time and within budget.
 
 DSDM is known for being highly business-focused, encouraging active user involvement, iterative development, and strict time management.
+
+![lmlDEgNizr86ESvCGkWG9z24uBf4m8_7zdsDM9-6izQ](https://github.com/user-attachments/assets/d3bed1a9-c3d4-4e0f-b1e4-b30604d8b533)
 
 ## 2. Core Philosophy of DSDM
 At the heart of DSDM is the belief that:
