@@ -52,3 +52,16 @@ Frequency Division Duplexing (FDD) is a method used in wireless communication sy
 
 4. Fixed Bandwidth: Uplink and downlink channels are fixed and can't dynamically adjust to traffic changes.
 
+## Comparison: FDD vs. TDD
+
+![{06AA59C8-B694-42E2-ADCA-8E7CC69BDB36}](https://github.com/user-attachments/assets/d16e21c2-c505-4761-a831-ccb06c690946)
+
+## FDD in 4G and 5G
+* LTE-FDD: Widely used globally, especially in rural and suburban areas due to better coverage.
+
+* 5G NR (New Radio): Supports both FDD and TDD. FDD is often used in lower frequency bands (sub-3 GHz) for wide-area coverage.
+
+* Dynamic Spectrum Sharing (DSS): Allows simultaneous use of LTE and 5G in FDD bands, improving spectrum efficiency.
+
+## Summary
+Frequency Division Duplexing is a well-established technique that ensures high-quality, simultaneous two-way communication by using separate frequency bands for uplink and downlink. It offers low latency and reliable performance, especially suitable for voice and symmetric data applications. Despite some inefficiencies with asymmetric traffic and added hardware complexity, FDD remains a key technology in current and legacy cellular networks.
