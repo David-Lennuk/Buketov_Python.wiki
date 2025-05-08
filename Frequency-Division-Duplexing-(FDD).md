@@ -65,3 +65,4 @@ Frequency Division Duplexing (FDD) is a method used in wireless communication sy
 
 ## Summary
 Frequency Division Duplexing is a well-established technique that ensures high-quality, simultaneous two-way communication by using separate frequency bands for uplink and downlink. It offers low latency and reliable performance, especially suitable for voice and symmetric data applications. Despite some inefficiencies with asymmetric traffic and added hardware complexity, FDD remains a key technology in current and legacy cellular networks.
+![image](https://github.com/user-attachments/assets/a4ec8099-6a2f-4a65-ad4f-8028be073a5f)
