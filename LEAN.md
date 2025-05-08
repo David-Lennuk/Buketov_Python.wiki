@@ -2,23 +2,23 @@
 
 Lean Project Management is a methodology that focuses on reducing waste and optimizing workflows. It is not just part of Agile, but a standalone approach that aims to use resources efficiently while constantly improving processes. Through Lean, teams focus on value creation and simplifying processes.
 
-Example of Waste in a Process:
+**Example of Waste in a Process:**
 
-The operator walks 25 feet to pick up a part.
+* The operator walks 25 feet to pick up a part.
 
-The operator retrieves a tool.
+* The operator retrieves a tool.
 
-The operator goes to where the tool is stored.
+* The operator goes to where the tool is stored.
 
-The operator brings the tool back to the chassis.
+* The operator brings the tool back to the chassis.
 
-The operator installs the part onto the chassis.
+* The operator installs the part onto the chassis.
 
-The operator secures the part with bolts.
+* The operator secures the part with bolts.
 
-The operator tightens the bolts with a tool.
+* The operator tightens the bolts with a tool.
 
-Adding Value:
+**Adding Value:**
 These steps may be necessary, but they may not always add value to the final product. Reducing unnecessary steps, such as walking back and forth for tools, would streamline the process and minimize waste.
 
 ## 2. Historical Background of Lean
