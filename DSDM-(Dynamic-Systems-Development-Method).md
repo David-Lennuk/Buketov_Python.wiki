@@ -6,11 +6,11 @@ DSDM is known for being highly business-focused, encouraging active user involve
 ## 2. Core Philosophy of DSDM
 At the heart of DSDM is the belief that:
 
-*** Nothing is built perfectly the first time.**
+* Nothing is built perfectly the first time.
 
-*** Projects must deliver products quickly and efficiently.**
+* Projects must deliver products quickly and efficiently.
 
-*** Time, cost, and quality are fixed, but features are variable.**
+* Time, cost, and quality are fixed, but features are variable.
 
 This approach allows the team to focus on high-priority functionality and deliver real value to the business quickly, while deferring lower-priority features.
 
