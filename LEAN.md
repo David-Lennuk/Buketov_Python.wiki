@@ -1,5 +1,7 @@
 ## 1. What is Lean Project Management?
 
+![image](https://github.com/user-attachments/assets/4ffca111-f2d7-4f5d-bf2d-ebbed56249d1)
+
 Lean Project Management is a methodology that focuses on reducing waste and optimizing workflows. It is not just part of Agile, but a standalone approach that aims to use resources efficiently while constantly improving processes. Through Lean, teams focus on value creation and simplifying processes.
 
 **Example of Waste in a Process:**
