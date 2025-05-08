@@ -15,6 +15,8 @@ Example format for a user story:
 
 This format helps focus on product interactions from the user’s perspective.
 
+![image](https://github.com/user-attachments/assets/f123d1ab-adfb-485e-8edc-bac0c2a5f9dc)
+
 ## 3. Benefits of User Story Mapping
 User story mapping helps simplify the creation of user experiences that delight customers. When performed correctly, it offers the following benefits:
 
