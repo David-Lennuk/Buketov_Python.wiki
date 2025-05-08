@@ -14,19 +14,19 @@ FDD places a strong emphasis on the reporting of progress at all levels and main
 ## 4. The FDD Life Cycle
 The FDD life cycle consists of five key stages that guide the development process from planning to the final delivery of features:
 
-# 1. Build Overall Model
+### 1. Build Overall Model
 In this stage, the development team creates a high-level analysis of the system and defines an overall model of how the software should work. This model serves as the foundation for the subsequent steps.
 
-# 2. Build Feature List
+### 2. Build Feature List
 In this phase, the system’s features are identified, described, and organized. The team lists all the features that will be developed and delivered.
 
-# 3. Plan by Feature
+### 3. Plan by Feature
 The development process is planned according to the features. The priority and schedule for each feature are determined to ensure that the most important features are developed first.
 
-# 4. Design by Feature
+### 4. Design by Feature
 Each feature is designed in detail. The design phase focuses on ensuring that each feature meets the requirements and fits well within the overall system.
 
-# 5. Build by Feature
+### 5. Build by Feature
 The development team then builds and integrates each feature incrementally. As features are completed, they are integrated into the system and delivered to the client.
 
 ## 5. Advantages of FDD
@@ -60,7 +60,7 @@ Reporting: FDD stresses constant reporting and progress tracking at all levels, 
 Task: Analyze Spotify Using FDD Methodology
 Imagine you are part of a development team tasked with building a Spotify-like application for music search, playback, and management.
 
-# 1. Build Overall Model
+### 1. Build Overall Model
 How the application works:
 
 Users can search for music, listen to songs, create playlists, and download music for offline listening.
@@ -70,7 +70,7 @@ The app can also recommend music based on listening history and preferences.
 Model Representation:
 A block diagram or flowchart might show how users interact with the system, how data flows from the user interface to the server, and how music is retrieved and played.
 
-# 2. Build Feature List
+### 2. Build Feature List
 Authentication: Login and user registration.
 
 Music Search: Users can search for songs or artists.
@@ -83,7 +83,7 @@ Offline Listening: Download songs for offline use.
 
 Recommendations: Based on user preferences and listening history.
 
-# 3. Plan by Feature
+### 3. Plan by Feature
 Prioritize Features:
 
 Authentication (highest priority).
@@ -98,7 +98,7 @@ Offline listening.
 
 Recommendations.
 
-# 4. Design by Feature
+### 4. Design by Feature
 Music Search:
 
 User Input: Users enter a song or artist name.
@@ -109,7 +109,7 @@ Server Response: The server returns a list of relevant songs.
 
 User Interaction: The user selects a song to listen to.
 
-# 5. Build by Feature
+### 5. Build by Feature
 Develop each feature one by one, starting with authentication, followed by search functionality, and so on.
 
 ## 9. Conclusion
