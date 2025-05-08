@@ -178,3 +178,5 @@ Example:
 * Sprint 2: Add reports.
 
 * Sprint 3: Implement reminders.
+
+![image](https://github.com/user-attachments/assets/456f6024-ba69-46e7-98a0-ba84c23df3f7)
