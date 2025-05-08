@@ -62,6 +62,8 @@ Reporting: FDD stresses constant reporting and progress tracking at all levels, 
 Task: Analyze Spotify Using FDD Methodology
 Imagine you are part of a development team tasked with building a Spotify-like application for music search, playback, and management.
 
+![image](https://github.com/user-attachments/assets/f5ab1c43-e911-42ba-8328-8ab1ef148d36)
+
 ### 1. Build Overall Model
 How the application works:
 
