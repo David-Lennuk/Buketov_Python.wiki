@@ -178,6 +178,8 @@ Complete a Value Stream Mapping exercise for a project by breaking it down into 
 
 * Comments: Additional notes.
 
+![lean-cat](https://github.com/user-attachments/assets/a3027589-e642-4cb1-bb7e-8b30df703c78)
+
 ## 9. Application of Lean Principles
 
 The five Lean principles form the foundation of creating an efficient organization. They help managers identify inefficiencies, improve workflows, and build a culture of continuous improvement. Implementing Lean can lead to:
