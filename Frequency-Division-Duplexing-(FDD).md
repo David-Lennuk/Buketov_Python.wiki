@@ -13,3 +13,42 @@ Frequency Division Duplexing (FDD) is a method used in wireless communication sy
 
 * Guard Band: A small unused frequency gap between the uplink and downlink to avoid interference.
 
+## Technical Characteristics
+
+![{15D8A137-1C4E-469B-8277-DEAC6A56886D}](https://github.com/user-attachments/assets/b7f8e2b0-dabc-4385-8082-ca25b0d8b651)
+
+
+## How FDD Works
+1. Spectrum Allocation: Regulatory bodies allocate frequency pairs — e.g., 1800 MHz uplink / 1900 MHz downlink.
+
+2. Transceiver Design: Devices are equipped with duplexers that allow simultaneous transmission and reception.
+
+2. Continuous Communication: Both channels remain open, enabling real-time voice and data transfer without waiting intervals.
+
+## Applications of FDD
+* Mobile networks: UMTS (3G), LTE-FDD (4G), and some 5G NR deployments.
+
+* Satellite communication
+
+* Fixed wireless access
+
+* Private LTE networks
+
+## Advantages of FDD
+1. Low Latency: Real-time communication is possible due to simultaneous uplink and downlink.
+
+2. Efficient for Symmetric Traffic: Ideal for services with balanced data needs in both directions (like voice calls).
+
+3. No Need for Precise Time Synchronization: Unlike TDD, base stations don't need to sync their time slots.
+
+4. Stable Performance: Less sensitive to traffic fluctuation and latency issues.
+
+## Disadvantages of FDD
+1. Spectrum Inefficiency for Asymmetric Traffic: Not optimal when downlink and uplink usage differ significantly.
+
+2. More Complex Hardware: Requires duplex filters, increasing cost and complexity.
+
+3. Wastes Guard Band: Guard bands between uplink and downlink reduce usable spectrum.
+
+4. Fixed Bandwidth: Uplink and downlink channels are fixed and can't dynamically adjust to traffic changes.
+
