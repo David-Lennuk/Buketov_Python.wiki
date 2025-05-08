@@ -8,6 +8,8 @@ FDD is particularly beneficial for larger projects and teams, where progress tra
 ## 2. History of FDD
 FDD was first introduced by Jeff De Luca in 1997 during a large-scale software development project. This project required a 15-month development cycle and a 50-member team. The methodology was later published in the book Java Modeling in Color with UML (1999), where FDD's iterative and feature-focused approach was outlined.
 
+![image](https://github.com/user-attachments/assets/0eda1803-30f3-4921-812a-b8c16aee3b6a)
+
 ## 3. What is Feature-Driven Development (FDD)?
 FDD is an agile methodology that breaks down the development process into small, manageable, and independently deliverable features. It follows an iterative and incremental approach, which allows for continuous improvements and regular delivery of updated working software.
 
