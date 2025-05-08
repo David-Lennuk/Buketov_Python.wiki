@@ -21,7 +21,7 @@ Lean Project Management is a methodology that focuses on reducing waste and opti
 **Adding Value:**
 These steps may be necessary, but they may not always add value to the final product. Reducing unnecessary steps, such as walking back and forth for tools, would streamline the process and minimize waste.
 
-![image](https://github.com/user-attachments/assets/bb16bf50-48ac-405e-a479-3f31a94c60b2)
+![i-love-lean-meme-lean](https://github.com/user-attachments/assets/cfce4e4b-ee1e-46c7-84d3-6802554672f7)
 
 ## 2. Historical Background of Lean
 
@@ -45,6 +45,8 @@ Lean manufacturing and project management originate from the Toyota Production S
 
 * Jidoka (Automation with a Human Touch): Problems should be detected automatically and resolved quickly in the 
   production process.
+
+![6f9evb](https://github.com/user-attachments/assets/704addac-d7df-4343-8314-96b46e6bcb3e)
 
 ## 3. The Global Spread of Lean
 
