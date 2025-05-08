@@ -21,6 +21,8 @@ Lean Project Management is a methodology that focuses on reducing waste and opti
 **Adding Value:**
 These steps may be necessary, but they may not always add value to the final product. Reducing unnecessary steps, such as walking back and forth for tools, would streamline the process and minimize waste.
 
+![image](https://github.com/user-attachments/assets/bb16bf50-48ac-405e-a479-3f31a94c60b2)
+
 ## 2. Historical Background of Lean
 
 Lean manufacturing and project management originate from the Toyota Production System (TPS), which was developed in Japan after World War II. Toyota aimed to improve its competitiveness and streamline production in a time when resources were scarce and the industry needed to recover quickly.
