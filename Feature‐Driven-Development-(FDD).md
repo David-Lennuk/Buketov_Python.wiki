@@ -1,6 +1,8 @@
 ## 1. Introduction to FDD
 Feature-Driven Development (FDD) is an agile software development methodology that emphasizes the building of features iteratively and incrementally. The main goal of FDD is to deliver working software that meets the customer's requirements regularly and continuously, with a focus on maintaining a clear and organized development process.
 
+![image](https://github.com/user-attachments/assets/8b35536c-80ad-4bca-b815-51eaf20aee3e)
+
 FDD is particularly beneficial for larger projects and teams, where progress tracking and reporting are crucial to ensuring the timely delivery of features.
 
 ## 2. History of FDD
